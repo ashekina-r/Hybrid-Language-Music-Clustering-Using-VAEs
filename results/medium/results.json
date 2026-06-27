@@ -1,0 +1,31 @@
+{
+  "config": {
+    "latent_dim": 256,
+    "epochs": 150,
+    "batch_size": 16,
+    "learning_rate": 0.0003,
+    "weight_decay": 1e-05,
+    "n_clusters": 7,
+    "data_dir": "data/processed",
+    "results_dir": "results/optimized_conv"
+  },
+  "clustering_results": {
+    "K-Means": {
+      "silhouette": -0.0022271841298788786,
+      "calinski_harabasz": 7.888656139373779,
+      "davies_bouldin": 5.0278470155422434,
+      "ari": 0.10312001553094649,
+      "nmi": 0.18891359150645676,
+      "purity": 0.3739495798319328
+    },
+    "Agglomerative": {
+      "silhouette": -0.022772014141082764,
+      "calinski_harabasz": 6.853810787200928,
+      "davies_bouldin": 5.067570221416642,
+      "ari": 0.12091270477751881,
+      "nmi": 0.24741986666034319,
+      "purity": 0.39285714285714285
+    }
+  },
+  "best_method": "Agglomerative"
+}

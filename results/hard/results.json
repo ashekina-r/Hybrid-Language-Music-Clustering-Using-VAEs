@@ -1,0 +1,52 @@
+{
+  "config": {
+    "audio_input_dim": 51680,
+    "text_input_dim": 1000,
+    "audio_hidden": [
+      2048,
+      1024,
+      512
+    ],
+    "text_hidden": [
+      512,
+      256
+    ],
+    "latent_dim": 128,
+    "epochs": 200,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "beta": 4.0,
+    "gamma": 100.0,
+    "anneal_epochs": 50,
+    "n_clusters": 7,
+    "data_dir": "data/processed"
+  },
+  "clustering_results": {
+    "K-Means": {
+      "silhouette": 0.09805075824260712,
+      "calinski_harabasz": 31.09322738647461,
+      "davies_bouldin": 2.1207706879888653,
+      "ari": 0.09192524283543412,
+      "nmi": 0.1709518722782369,
+      "purity": 0.36764705882352944
+    },
+    "Agglomerative": {
+      "silhouette": 0.1017533466219902,
+      "calinski_harabasz": 25.453346252441406,
+      "davies_bouldin": 2.338404796139422,
+      "ari": 0.07099646157233033,
+      "nmi": 0.16476137505484345,
+      "purity": 0.36134453781512604
+    },
+    "Spectral": {
+      "silhouette": -0.015407711267471313,
+      "calinski_harabasz": 21.51060676574707,
+      "davies_bouldin": 2.4759963851582616,
+      "ari": 0.05629282522975105,
+      "nmi": 0.13332313583121874,
+      "purity": 0.3319327731092437
+    }
+  },
+  "best_method": "K-Means"
+}
